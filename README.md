@@ -8,3 +8,6 @@ A python script has been created to automate populating this taxonomy. This scri
 Eventually, an open-weight model will be trained to replicate the quantitative and qualitative evaluation of AIxNuclear threat according to the taxonomy populated by specialists in nuclear engineering, nuclear security, nonproliferation, AI design, cyber security, and so on.
 
 This taxonomy and all related data are built without security clearance or any proprietary information.
+
+## Published Page:
+https://dom-brennan.github.io/AIxNuclear-Threat-Taxonomy/
